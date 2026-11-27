@@ -96,7 +96,7 @@ All metrics are on the 885-row held-out test set. Precision, Recall and F1 are w
 
 | ML Model Name | Accuracy | AUC | Precision | Recall | F1 | MCC |
 |---|---|---|---|---|---|---|
-| Logistic Regression | 0.7401 | 0.9007 | 0.7707 | 0.7401 | 0.7511 | 0.5934 |
+| Logistic Regression | 0.7390 | 0.9007 | 0.7702 | 0.7390 | 0.7502 | 0.5918 |
 | Decision Tree | 0.6712 | 0.8592 | 0.7650 | 0.6712 | 0.6972 | 0.5245 |
 | kNN | 0.7119 | 0.8381 | 0.7012 | 0.7119 | 0.6878 | 0.5198 |
 | Naive Bayes | 0.6847 | 0.8265 | 0.6934 | 0.6847 | 0.6813 | 0.4824 |
@@ -112,7 +112,7 @@ Confusion matrices for every model and the permutation feature importance of the
 
 | ML Model Name | Observation about model performance |
 |---|---|
-| Logistic Regression | Accuracy 74.01%, AUC 0.9007, F1 0.7511, MCC 0.5934. Second-best model overall and tied with Random Forest on AUC, so its class-probability ranking is as good as the ensemble's. With class-balanced weights it recalls 72.9% of dropouts. Its strong result shows that much of the signal (approved units, grades, fee status) is close to linearly separable after one-hot encoding and scaling. |
+| Logistic Regression | Accuracy 73.90%, AUC 0.9007, F1 0.7502, MCC 0.5918. Second-best model overall and tied with Random Forest on AUC, so its class-probability ranking is as good as the ensemble's. With class-balanced weights it recalls 72.5% of dropouts. Its strong result shows that much of the signal (approved units, grades, fee status) is close to linearly separable after one-hot encoding and scaling. |
 | Decision Tree | Accuracy 67.12%, AUC 0.8592, F1 0.6972, MCC 0.5245. Lowest accuracy of the five, but the highest weighted precision after the two leaders (0.7650): the balanced class weights push more students into the minority Enrolled class, which costs accuracy. A single tree (max depth 8) is interpretable but has higher variance than the ensemble. |
 | kNN | Accuracy 71.19%, AUC 0.8381, F1 0.6878, MCC 0.5198. Competitive accuracy, but the lowest Dropout recall of the distance-based and tree models (63.0%) and a lower AUC. With 36 features expanded to many one-hot columns, Euclidean distance becomes less informative, and kNN has no class weighting, so it favours the majority Graduate class. |
 | Naive Bayes | Accuracy 68.47%, AUC 0.8265, F1 0.6813, MCC 0.4824. Lowest MCC and AUC. With default settings it scored only 21.6% accuracy, because one-hot columns for rare categories have near-zero variance and distort the Gaussian likelihoods; tuning var_smoothing by 5-fold cross-validation on the training data (selected value 0.1) corrected this. The feature-independence assumption is still violated (e.g. 1st- and 2nd-semester results are strongly correlated), which limits its performance. |
