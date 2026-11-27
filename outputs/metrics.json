@@ -1,0 +1,47 @@
+[
+  {
+    "Model":"Random Forest",
+    "Accuracy":0.7762711864,
+    "AUC":0.9006757822,
+    "Precision":0.7747036035,
+    "Recall":0.7762711864,
+    "F1":0.7741039212,
+    "MCC":0.6333551193
+  },
+  {
+    "Model":"Logistic Regression",
+    "Accuracy":0.7401129944,
+    "AUC":0.9006774502,
+    "Precision":0.770728337,
+    "Recall":0.7401129944,
+    "F1":0.7511274693,
+    "MCC":0.5934219511
+  },
+  {
+    "Model":"Decision Tree",
+    "Accuracy":0.6711864407,
+    "AUC":0.8591717035,
+    "Precision":0.7649923096,
+    "Recall":0.6711864407,
+    "F1":0.6971978156,
+    "MCC":0.5244595204
+  },
+  {
+    "Model":"K-Nearest Neighbors",
+    "Accuracy":0.7118644068,
+    "AUC":0.8380580131,
+    "Precision":0.7011751055,
+    "Recall":0.7118644068,
+    "F1":0.6878406491,
+    "MCC":0.5197793987
+  },
+  {
+    "Model":"Gaussian Naive Bayes",
+    "Accuracy":0.6847457627,
+    "AUC":0.8265330778,
+    "Precision":0.693441557,
+    "Recall":0.6847457627,
+    "F1":0.681255796,
+    "MCC":0.4824040417
+  }
+]

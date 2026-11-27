@@ -1,0 +1,17 @@
+{
+  "dataset": "UCI Predict Students' Dropout and Academic Success",
+  "source": "https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success",
+  "rows_after_duplicate_removal": 4424,
+  "feature_count": 36,
+  "categorical_feature_count": 17,
+  "numeric_feature_count": 19,
+  "training_rows": 3539,
+  "testing_rows": 885,
+  "random_state": 5098,
+  "class_distribution": {
+    "Graduate": 2209,
+    "Dropout": 1421,
+    "Enrolled": 794
+  },
+  "best_model_by_weighted_f1": "Random Forest"
+}
